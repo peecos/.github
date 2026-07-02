@@ -24,3 +24,10 @@ The goal: build computing around the person's durable information and authority,
 -> **[peecos.org](https://www.peecos.org)** - the public home of the framework
 -> **[PIOS 2.0 master documentation](https://www.peecos.org/pios/master)** - standalone navigable master HTML
 -> **[peecos/pios](https://github.com/peecos/pios)** - source repository for the public framework documentation
+
+## License
+
+PIOS framework documentation is licensed under CC BY 4.0 with attribution to
+Valto Loikkanen / peecos. Public implementation templates use Apache-2.0.
+Project names and logos are reserved for accurate project reference and do not
+imply endorsement.

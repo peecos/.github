@@ -19,3 +19,6 @@ The peecos.org website source. Contributions welcome for content accuracy, acces
 - Open an issue before starting significant work
 - Keep PRs focused — one concern per PR
 - Follow the terminology defined in [pios](https://github.com/peecos/pios) - consistency matters
+- Preserve license and attribution boundaries: framework documentation is
+  CC BY 4.0, implementation code is Apache-2.0, and project names/logos are not
+  licensed as brands.
