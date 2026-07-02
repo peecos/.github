@@ -22,5 +22,5 @@ The goal: build computing around the person's durable information and authority,
 ## Learn more
 
 -> **[peecos.org](https://www.peecos.org)** - the public home of the framework
--> **[PIOS 2.0 master documentation](https://www.peecos.org/pios/master/)** - standalone navigable master HTML
+-> **[PIOS 2.0 master documentation](https://www.peecos.org/pios/master)** - standalone navigable master HTML
 -> **[peecos/pios](https://github.com/peecos/pios)** - source repository for the public framework documentation
