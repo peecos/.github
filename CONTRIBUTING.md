@@ -1,8 +1,8 @@
 # Contributing to peecos
 
-## pios-global
+## pios
 
-The PIOS reference wiki is the canonical neutral framework — concepts, architecture, and specifications for any implementer.
+The PIOS 2.0 repository is the canonical neutral framework documentation: concepts, architecture, and specifications for any implementer.
 
 **What belongs here:** framework-level concepts, architecture decisions, system design, terminology definitions — written to apply universally, independent of any specific person's setup.
 
@@ -18,4 +18,4 @@ The peecos.org website source. Contributions welcome for content accuracy, acces
 
 - Open an issue before starting significant work
 - Keep PRs focused — one concern per PR
-- Follow the terminology defined in [pios-global](https://github.com/peecos/pios-global) — consistency matters
+- Follow the terminology defined in [pios](https://github.com/peecos/pios) - consistency matters
