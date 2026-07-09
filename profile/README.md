@@ -2,7 +2,7 @@
 
 The open organization behind the **PIOS 2.0** framework.
 
-PIOS is a Personal Intelligence Operating System model for owner-controlled personal information infrastructure: preserved sources, canonical events, structured knowledge, retrieval surfaces, governance, and portable setup paths for agents and applications.
+PIOS is a Personal Information Operating System model for owner-controlled personal information infrastructure: preserved sources, canonical events, structured knowledge, retrieval surfaces, governance, and portable setup paths for agents and applications.
 
 The goal: build computing around the person's durable information and authority, and let AI, interfaces, and runtime services operate inside that foundation rather than above or outside it.
 
@@ -17,6 +17,7 @@ The goal: build computing around the person's durable information and authority,
 | [pios-core-self-hosted](https://github.com/peecos/pios-core-self-hosted) | Core Self-Hosted VM template and release tooling |
 | [peecos-web](https://github.com/peecos/peecos-web) | Source for [peecos.org](https://www.peecos.org), the public home of the framework |
 | [brand](https://github.com/peecos/brand) | Visual design guide — logo, typography, colors, component conventions |
+| [media](https://github.com/peecos/media) | Overview media — video, audio, and the architectural manifesto |
 
 ---
 
