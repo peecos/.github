@@ -34,9 +34,12 @@ The goal: build computing around the person's durable information and authority,
 
 ## License
 
-© 2026 Valto Loikkanen / peecos. PIOS framework documentation is licensed under
-CC BY 4.0 with attribution to Valto Loikkanen / peecos. Public implementation
-templates use Apache-2.0. Project names and logos are reserved for accurate
-project reference and do not imply endorsement.
+Made to be used, shared, and built on. PIOS framework documentation is openly
+available under Creative Commons. Public implementation templates use a
+permissive open-source licence. Project names and logos may be used to refer
+accurately to the initiative, but not to suggest official endorsement.
+
+Creative Commons Attribution 4.0 - Valto Loikkanen / PeeCos. Apache 2.0 Open
+Source.
 
 Contact: valto@valtoai.com
