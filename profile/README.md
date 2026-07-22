@@ -32,7 +32,7 @@ The goal: build computing around the person's durable information and authority,
 
 **[EIOS](https://github.com/entity-core)** ([entitycore.org](https://entitycore.org)) is the entity-scale sibling of PIOS — independent since 2026-07-08, forked with attribution. PIOS centers on a person; EIOS centers on an organization.
 
-## License
+## Open Source
 
 Made to be used, shared, and built on. PIOS framework documentation is openly
 available under Creative Commons. Public implementation templates use a
