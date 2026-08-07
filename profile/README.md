@@ -6,6 +6,8 @@ PIOS is a Personal Information Operating System model for owner-controlled perso
 
 The goal: build computing around the person's durable information and authority, and let AI, interfaces, and runtime services operate inside that foundation rather than above or outside it.
 
+**Want to get involved?** peecos welcomes independent implementations, documentation help, testing, and new compatible projects. Start at [peecos.org/get-involved](https://www.peecos.org/get-involved) or see [CONTRIBUTING.md](https://github.com/peecos/.github/blob/main/CONTRIBUTING.md).
+
 ---
 
 ## Repositories
@@ -35,11 +37,12 @@ The goal: build computing around the person's durable information and authority,
 ## Open Source
 
 Made to be used, shared, and built on. PIOS framework documentation is openly
-available under Creative Commons. Public implementation templates use a
-permissive open-source licence. Project names and logos may be used to refer
-accurately to the initiative, but not to suggest official endorsement.
+available under Creative Commons; public implementation templates use a
+permissive open-source license. Use the project names and logos freely to
+refer to the initiative — the one boundary is not implying official
+endorsement you don't have.
 
-Creative Commons Attribution 4.0 - Valto Loikkanen / PeeCos. Apache 2.0 Open
-Source.
+Documentation: Creative Commons Attribution 4.0, Valto Loikkanen / peecos.
+Code and templates: Apache 2.0.
 
 Contact: valto@valtoai.com
