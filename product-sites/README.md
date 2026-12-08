@@ -3,7 +3,8 @@
 Owner direction, December 8, 2026: peecos.org is the main umbrella, while each main
 public product/framework repository owns a dedicated GitHub Pages product site.
 Agent VM Starter has the public nickname **Staff in a Box**; its repository name
-and technical identity remain unchanged.
+and technical identity remain unchanged. Agent VM + PIOS Solo Liquid uses the
+public nickname **Entourage in a Box**, retaining its technical repository identity.
 
 The catalog lists six current public projects. Brand, media and community files
 are shared supporting resources. Hosted or multi-tenant services must describe

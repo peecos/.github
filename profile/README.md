@@ -19,7 +19,7 @@ peecos is the umbrella. Each project has its own product site and source.
 | Staff in a Box | [Explore](https://peecos.github.io/agent-vm-starter/) | [agent-vm-starter](https://github.com/peecos/agent-vm-starter) |
 | PIOS | [Explore](https://peecos.github.io/pios/) | [pios](https://github.com/peecos/pios) |
 | PIOS Solo Liquid | [Explore](https://peecos.github.io/pios-solo-liquid/) | [pios-solo-liquid](https://github.com/peecos/pios-solo-liquid) |
-| Agent VM + PIOS Solo Liquid | [Explore](https://peecos.github.io/agent-vm-pios-solo-liquid/) | [agent-vm-pios-solo-liquid](https://github.com/peecos/agent-vm-pios-solo-liquid) |
+| Entourage in a Box | [Explore](https://peecos.github.io/agent-vm-pios-solo-liquid/) | [agent-vm-pios-solo-liquid](https://github.com/peecos/agent-vm-pios-solo-liquid) |
 | PIOS Core Self-Hosted | [Explore](https://peecos.github.io/pios-core-self-hosted/) | [pios-core-self-hosted](https://github.com/peecos/pios-core-self-hosted) |
 | PIOS Core on AWS | [Explore](https://peecos.github.io/pios-core-aws-template/) | [pios-core-aws-template](https://github.com/peecos/pios-core-aws-template) |
 
