@@ -10,16 +10,25 @@ The goal: build computing around the person's durable information and authority,
 
 ---
 
-## Repositories
+## Products and framework
 
-| Repo | Purpose |
-|------|---------|
-| [pios](https://github.com/peecos/pios) | PIOS 2.0 master documentation and framework reference |
-| [pios-core-aws-template](https://github.com/peecos/pios-core-aws-template) | Core Managed AWS self-setup template path |
-| [pios-core-self-hosted](https://github.com/peecos/pios-core-self-hosted) | Core Self-Hosted VM template and release tooling |
-| [peecos-web](https://github.com/peecos/peecos-web) | Source for [peecos.org](https://www.peecos.org), the public home of the framework |
-| [brand](https://github.com/peecos/brand) | Visual design guide — logo, typography, colors, component conventions |
-| [media](https://github.com/peecos/media) | Overview media — video, audio, and the architectural manifesto |
+peecos is the umbrella. Each project has its own product site and source.
+
+| Product | Dedicated website | Source |
+| --- | --- | --- |
+| Staff in a Box | [Explore](https://peecos.github.io/agent-vm-starter/) | [agent-vm-starter](https://github.com/peecos/agent-vm-starter) |
+| PIOS | [Explore](https://peecos.github.io/pios/) | [pios](https://github.com/peecos/pios) |
+| PIOS Solo Liquid | [Explore](https://peecos.github.io/pios-solo-liquid/) | [pios-solo-liquid](https://github.com/peecos/pios-solo-liquid) |
+| Agent VM + PIOS Solo Liquid | [Explore](https://peecos.github.io/agent-vm-pios-solo-liquid/) | [agent-vm-pios-solo-liquid](https://github.com/peecos/agent-vm-pios-solo-liquid) |
+| PIOS Core Self-Hosted | [Explore](https://peecos.github.io/pios-core-self-hosted/) | [pios-core-self-hosted](https://github.com/peecos/pios-core-self-hosted) |
+| PIOS Core on AWS | [Explore](https://peecos.github.io/pios-core-aws-template/) | [pios-core-aws-template](https://github.com/peecos/pios-core-aws-template) |
+
+## Shared resources
+
+- [peecos.org](https://www.peecos.org/) — the umbrella website.
+- [Brand](https://github.com/peecos/brand) — shared visual identity.
+- [Media](https://github.com/peecos/media) — overview audio, video and manifesto.
+- [Product-site publication conventions](../product-sites/README.md) and [catalog](../product-sites/catalog.json).
 
 ---
 
