@@ -48,3 +48,5 @@ The separate peecos.org Lovable Publish action remains its existing release path
 
 Code/styling: Apache-2.0. Explanatory documentation: CC BY 4.0,
 Valto Loikkanen / peecos. Third-party fonts retain bundled licenses.
+
+Staff in a Box composes portable Pals, skills, collaboration and execution. Agent VM Starter is its VM reference. Entourage adds PIOS, realized here with Solo Liquid. PAL identity, technical execution and scoped authority remain separate; see the product masters for implementation and maturity.
