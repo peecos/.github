@@ -3,10 +3,10 @@
     "repo": "agent-vm-starter",
     "name": "Staff in a Box",
     "technical_name": "Agent VM Starter",
-    "kind": "Independent agent workspace",
+    "kind": "Portable Pals, with a complete VM workspace",
     "site_url": "https://peecos.github.io/agent-vm-starter/",
     "source_url": "https://github.com/peecos/agent-vm-starter",
-    "description": "Give your AI agents a workspace of their own, with the tools, access and continuity to carry useful work forward.",
+    "description": "Bring continuing AI collaborators, skills and execution together. Agent VM Starter provides a complete workspace, with PIOS optional.",
     "status": "Blueprint published",
     "status_detail": "Standalone runtime qualification is next. The specification and bootstrap Skill are available now."
   },
@@ -29,17 +29,17 @@
     "site_url": "https://peecos.github.io/pios-solo-liquid/",
     "source_url": "https://github.com/peecos/pios-solo-liquid",
     "description": "Begin with an owner-controlled environment and a capable native Builder. Let useful capabilities take shape through intelligence, Skills and software.",
-    "status": "Master 0.6 · Blueprint release",
+    "status": "Master 0.7 \u00b7 Blueprint release",
     "status_detail": "Bootstrap and Builder Skills are published. A qualified runtime and golden-image release remain on the roadmap."
   },
   {
     "repo": "agent-vm-pios-solo-liquid",
     "name": "Entourage in a Box",
     "technical_name": "Agent VM + PIOS Solo Liquid",
-    "kind": "One optional host, two clear responsibilities",
+    "kind": "Staff in a Box combined with PIOS",
     "site_url": "https://peecos.github.io/agent-vm-pios-solo-liquid/",
     "source_url": "https://github.com/peecos/agent-vm-pios-solo-liquid",
-    "description": "Compose the complete independent agent workspace and PIOS Solo Liquid on one VM, with separate settings, authority and recovery.",
+    "description": "Combine Staff in a Box with PIOS. This reference brings the complete Agent VM workspace and PIOS Solo Liquid together with separate authority and recovery.",
     "status": "Combined blueprint published",
     "status_detail": "The combined reference runtime is in development. Full native acceptance and a golden image remain separate milestones."
   },
